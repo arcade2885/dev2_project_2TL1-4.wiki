@@ -13,7 +13,7 @@ type: note
 
 # Informations sur le document
 
-- Titre
+- Soirée quiz
 - Auteurs
 - Historique : dates des différentes versions, et modifications apportées à chaque version
 - Date de validation par le client
