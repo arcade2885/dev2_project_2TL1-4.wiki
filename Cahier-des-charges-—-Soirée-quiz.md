@@ -53,7 +53,13 @@ Ils se présentent entre 10 à 16 équipes de 2 à 6 personnes chacune, chaque �
 | Serveuse | utilisateurs secondaire. Encoder des points ou vérifier les scores |
 | Groupe 2TL1-4 | Prestataire. Réalise l’application. |
 - Présentation des grandes lignes du projet
-
+| Élément | Format | Exemple |
+| --- | --- | --- |
+| Règle métier | RM-xx | RM-01 |
+| Donnée | D-xx | D-02 |
+| Fonctionnalité | F-xx | F-03 |
+| Exigence fonctionnelle | EF-xx.y (xx = numéro de la fonctionnalité) | EF-03.2 |
+| Exigence non fonctionnelle | ENF-xx | ENF-04 |
 ## 1.3. Objectifs du projet
 
 - Ce que le projet permet concrètement de résoudre. Chaque objectif doit être mesurable.
