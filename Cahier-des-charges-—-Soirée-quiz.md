@@ -47,11 +47,14 @@ Ils se présentent entre 10 à 16 équipes de 2 à 6 personnes chacune, chaque �
 
 - Problématique à solutionner : quelle est la situation actuelle, et quels problèmes pose-t-elle ?
       Pour le moment, il corrige tout sur papier , additionne les scores à la main et note le classement au tableau. Le        problème étant qu'il se trompe, et que c'est long. Ne veut pas utiliser excel car pas assez intuitif.
-- Présentation des parties prenantes (client, prestataires, ...)
-| **Partie prenante**  | **Rôle** |
-| Gérant | Client + utilisateur principale. encode les points , afficher le score |
-| Serveuse | utilisateurs secondaire. Encoder des points ou vérifier les scores |
+- Présentation des parties prenantes (client, prestataires, ...).
+
+| **Partie prenante**  | **Rôle** | 
+| --- | --- |
+| Gérant | Client + utilisateur principale. encode les points , afficher le score | 
+| Serveuse | utilisateurs secondaire. Encoder des points ou vérifier les scores | 
 | Groupe 2TL1-4 | Prestataire. Réalise l’application. |
+
 - Présentation des grandes lignes du projet
 Créé une application simple permettent au gérant d'ajouter/ enlever des équipe, de calculer les points pour les équipes et les afficher 
 
