@@ -15,7 +15,7 @@ type: note
 
 - **Titre :** Cahier des charges — Soirée quiz
 - **Auteurs :** 2TL1-4
-- Historique : dates des différentes versions, et modifications apportées à chaque version. 14/10, modification : titre, auteurs, 1.1, 1.2
+- Historique : dates des différentes versions, et modifications apportées à chaque version. 14/10, modification : titre, auteurs, 1.1, 1.2, 1.3
 - Date de validation par le client
 - ...
 
@@ -53,21 +53,22 @@ Ils se présentent entre 10 à 16 équipes de 2 à 6 personnes chacune, chaque �
 | Serveuse | utilisateurs secondaire. Encoder des points ou vérifier les scores |
 | Groupe 2TL1-4 | Prestataire. Réalise l’application. |
 - Présentation des grandes lignes du projet
-| Élément | Format | Exemple |
-| --- | --- | --- |
-| Règle métier | RM-xx | RM-01 |
-| Donnée | D-xx | D-02 |
-| Fonctionnalité | F-xx | F-03 |
-| Exigence fonctionnelle | EF-xx.y (xx = numéro de la fonctionnalité) | EF-03.2 |
-| Exigence non fonctionnelle | ENF-xx | ENF-04 |
+Créé une application simple permettent au gérant d'ajouter/ enlever des équipe, de calculer les points pour les équipes et les afficher 
+
 ## 1.3. Objectifs du projet
 
 - Ce que le projet permet concrètement de résoudre. Chaque objectif doit être mesurable.
 - Plus-value de la réalisation : qu'est-ce que le client va gagner avec ce projet ? Idéalement quantifiable.
 - Risques en cas de non-réalisation, alternatives possibles.
- 1. Encoder les points de chaque équipe
--
--
+ 1. Créé/ enlever des équipes
+ 2. Calculer les points de chaque équipe
+ 3. Afficher le résultat
+ 4. Préparer les questions
+ 5. Ne pas avoir deux fois le même nom d'équipe
+
+**Plus-value**. Ne plus faire d'erreur de calcule et rendre le tout plus rapide
+
+**Risques en cas de non-réalisation, alternatives possibles**. Les erreur de calcule et le temps perdu reste. J'ai proposer des alternatives mais c'était soit trop complexe pour le gérant soit pas adapté pour les groupes d'habitués. 
 
 # 2. Description générale
 
