@@ -13,8 +13,8 @@ type: note
 
 # Informations sur le document
 
-- Soirée quiz
-- Auteurs
+- cahier des charges — Soirée quiz
+- 2TL1-4
 - Historique : dates des différentes versions, et modifications apportées à chaque version
 - Date de validation par le client
 - ...
