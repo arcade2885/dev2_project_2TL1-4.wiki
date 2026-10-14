@@ -13,9 +13,9 @@ type: note
 
 # Informations sur le document
 
-- cahier des charges — Soirée quiz
-- 2TL1-4
-- Historique : dates des différentes versions, et modifications apportées à chaque version
+- **Titre :** Cahier des charges — Soirée quiz
+- **Auteurs :** 2TL1-4
+- Historique : dates des différentes versions, et modifications apportées à chaque version. 14/10, modification : titre, auteurs, 1.1, 1.2
 - Date de validation par le client
 - ...
 
@@ -37,13 +37,21 @@ Objectif de cette section : avoir rapidement en tête les éléments et enjeux p
 
 ## 1.1. Présentation du client / de l'entreprise
 
-- Présentation du client
-- Présentation de son contexte métier et de ses enjeux
+- "Présentation du client" 
+Le café des Curieux organise tout les mardis de 20h à 22h30 une soirée quiz.
+- "Présentation de son contexte métier et de ses enjeux"
+Ils se présentent entre 10 à 16 équipes de 2 à 6 personnes chacune, chaque équipe note les réponses sur leurs feuilles qu'ils font passer à la serveuse qui aide à récupérer les totaux, et le gérant additions et affiche les scores. 
+
 
 ## 1.2. Présentation du projet
 
 - Problématique à solutionner : quelle est la situation actuelle, et quels problèmes pose-t-elle ?
+      Pour le moment, il corrige tout sur papier , additionne les scores à la main et note le classement au tableau. Le        problème étant qu'il se trompe, et que c'est long. Ne veut pas utiliser excel car pas assez intuitif.
 - Présentation des parties prenantes (client, prestataires, ...)
+| **Partie prenante**  | **Rôle** |
+| Gérant         | Client + utilisateur principale. encode les points , afficher le score  |
+| Serveuse       | utilisateurs secondaire. Encoder des points ou vérifier les scores  |
+| Groupe 2TL1-4  | Prestataire. Réalise l’application. |
 - Présentation des grandes lignes du projet
 
 ## 1.3. Objectifs du projet
@@ -51,6 +59,9 @@ Objectif de cette section : avoir rapidement en tête les éléments et enjeux p
 - Ce que le projet permet concrètement de résoudre. Chaque objectif doit être mesurable.
 - Plus-value de la réalisation : qu'est-ce que le client va gagner avec ce projet ? Idéalement quantifiable.
 - Risques en cas de non-réalisation, alternatives possibles.
+ 1. Encoder les points de chaque équipe
+-
+-
 
 # 2. Description générale
 
