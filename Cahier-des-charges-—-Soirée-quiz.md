@@ -17,6 +17,7 @@ type: note
 - **Auteurs :** 2TL1-4
 - Historique : dates des différentes versions, et modifications apportées à chaque version.
   14/10, GVH,  modification : titre, auteurs, 1.1, 1.2, 1.3
+  15/10, GVH,  modification : 2.1, 2.2, 2.3, 2.4, 2.5
 - Date de validation par le client
 - ...
 
@@ -92,7 +93,7 @@ Objectif de cette section : donner les grandes lignes de la solution à réalise
 
 - Garder le format papier pour les équipes.
 - Aucun système de base existant.
-- Faire une application pour l'utilisation personnel du gérant/Aide.
+- Faire une application pour l'utilisation personnel du gérant/Remplacent.
 - L'application fait automatiquement les calcule et la mise en forme pour pouvoir afficher les résultats.
 
 ## 2.2. Profils utilisateurs (acteurs)
@@ -102,7 +103,8 @@ Pour chaque type d'utilisateur : qui il est, ce qu'il attend du système, son ni
 | Acteur | Description |
 | --- | --- |
 | Gérant | Acteur principal; Bas niveau en informatique; rentre le nom des équipes et leurs points.  |
-| Serveuse/ Aide | Acteur occasionnel; Aucun niveau en informatique; Pareil que le gérant. |
+| Serveuse | Acteur occasionnel; Aucun niveau en informatique; Pareil que le gérant. |
+| Remplacent | Acteur occasionnel; Aucun niveau en informatique; Pareil que le gérant. |
 
 ## 2.3. Périmètre
 
@@ -130,7 +132,13 @@ Où placer une règle métier ?
 - Si elle concerne **plusieurs fonctionnalités**, elle est décrite ici, avec un identifiant, et les exigences y font référence.
 - Si elle ne concerne **qu'une seule fonctionnalité**, elle peut être décrite directement dans les exigences de cette fonctionnalité.
 
-- **RM-01** 
+- **RM-01**: Une question dure entre 30s et 1min. 
+- **RM-02**: Une question peut valoir 1 ou 2 point.
+- **RM-03**: Le gérant peut rajouter un point pour une réponse créative/drôle.
+- **RM-04**: Des question où l'on peut parier ses points existe (même en négatif), mise de 1 à 5 points et l'on gagne sa mise.
+- **RM-05**: Un Joker existe pour chaque équipe, utilisable 1 fois par soirée pour doublé les points de la question sauf le parie et il faut l'activer avant que la question soit afficher.
+
+PS: je sais pas si c'est le bonne endroit pour sa.
 
 Une règle ne doit jamais être décrite à deux endroits.
 
@@ -158,6 +166,39 @@ Pour chaque donnée, préciser :
 > | *Consulter* | *Patient (ses rendez-vous), médecin, secrétariat* | *F-02, F-03* |
 > | *Annuler* | *Patient (jusqu'à 24h avant), secrétariat* | *F-02, F-04* |
 > | *Modifier* | *— (on annule puis on reprend un rendez-vous)* | *—* |
+
+***D-01 Gérer les équipes***
+
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Créer une équipe | Gérant, Remplacent | F-01 |
+| Supprimer une équipe | Gérant, Remplacent | F-02 |
+| Modifier le nom d'une équipe | Gérant, Remplacent | F-03 |
+
+***D-02 Gérer les scores***
+
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Gérer les points | Gérant, Serveuse, Remplacent | F-04 |
+| Gérer les paries | Gérant, Remplacent | F-05 |
+| Activer le joker pour une équipe | Gérant, Serveuse, Remplacent | F-06 |
+
+***D-03 Gérer les Questions***
+
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Sélectionner une question | Gérant, Remplacent | F-07 |
+| Crée une question | Gérant | F-08 |
+| Classer les questions par difficulté/catégorie | Gérant, Serveuse, Remplacent | F-09 |
+
+***D-03 Gérer l'affichage***
+
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Monter le classement | Gérant, Remplacent | F-10 |
+| Afficher une question | Gérant | F-11 |
+| Afficher/masqué la réponse | Gérant | F-12 |
+
 
 # 3. Exigences
 
