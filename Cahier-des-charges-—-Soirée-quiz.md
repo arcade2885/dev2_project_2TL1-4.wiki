@@ -84,15 +84,16 @@ Créé une application simple permettent au gérant d'ajouter/ enlever des équi
 
 Objectif de cette section : donner les grandes lignes de la solution à réaliser.
 
-- Garder le format papier pour les équipes.
-- Faire une application pour l'utilisation personnel du gérant.
-- L'application fait automatiquement les calcule et  la mise en forme pour pouvoir afficher les résultats.
-
 ## 2.1. Vue d'ensemble du produit et de son environnement
 
 - Systèmes existants avec lesquels la solution doit cohabiter ou communiquer
 - Interfaces avec ces systèmes
 - ...
+
+- Garder le format papier pour les équipes.
+- Aucun système de base existant.
+- Faire une application pour l'utilisation personnel du gérant.
+- L'application fait automatiquement les calcule et la mise en forme pour pouvoir afficher les résultats.
 
 ## 2.2. Profils utilisateurs (acteurs)
 
