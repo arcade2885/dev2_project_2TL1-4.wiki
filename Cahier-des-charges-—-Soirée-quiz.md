@@ -92,18 +92,27 @@ Objectif de cette section : donner les grandes lignes de la solution à réalise
 
 - Garder le format papier pour les équipes.
 - Aucun système de base existant.
-- Faire une application pour l'utilisation personnel du gérant.
+- Faire une application pour l'utilisation personnel du gérant/Aide.
 - L'application fait automatiquement les calcule et la mise en forme pour pouvoir afficher les résultats.
 
 ## 2.2. Profils utilisateurs (acteurs)
 
 Pour chaque type d'utilisateur : qui il est, ce qu'il attend du système, son niveau de familiarité avec l'informatique, ses contraintes particulières.
 
+| Acteur | Description |
+| --- | --- |
+| Gérant | Acteur principal; Bas niveau en informatique; rentre le nom des équipes et leurs points.  |
+| Serveuse/ Aide | Acteur occasionnel; Aucun niveau en informatique; Pareil que le gérant. |
+
 ## 2.3. Périmètre
 
 Ce qui est inclus, et ce qui est explicitement exclu. Cet élément est important à préciser afin d'éviter les dérives de périmètre et les débordements de budget !
 
 Les exclusions doivent avoir été validées avec le client.
+
+**Inclus :** calcule des points, affichage score, minuteur pour les questions, masquer les réponses jusqu'au bon moment, un backup en cas de crash.
+
+**Exclus :** il ne faut pas que le classement s'affiche trop tôt ou qu'une réponse se dévoile trop tôt.
 
 ## 2.4. Règles métier
 
@@ -120,6 +129,8 @@ Où placer une règle métier ?
 
 - Si elle concerne **plusieurs fonctionnalités**, elle est décrite ici, avec un identifiant, et les exigences y font référence.
 - Si elle ne concerne **qu'une seule fonctionnalité**, elle peut être décrite directement dans les exigences de cette fonctionnalité.
+
+- **RM-01** 
 
 Une règle ne doit jamais être décrite à deux endroits.
 
