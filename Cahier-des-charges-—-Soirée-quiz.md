@@ -63,18 +63,18 @@ Ils se présentent entre 10 à 16 équipes de 2 à 6 personnes chacune, chaque �
 
 - Présentation des grandes lignes du projet
 
-Créé une application simple permettent au gérant d'ajouter/ enlever des équipe, de calculer les points pour les équipes et les afficher 
+Créé une application simple permettent au gérant d'ajouter/ enlever des équipe, de calculer les points pour les équipes et les afficher.
 
 ## 1.3. Objectifs du projet
 
 - Ce que le projet permet concrètement de résoudre. Chaque objectif doit être mesurable.
 - Plus-value de la réalisation : qu'est-ce que le client va gagner avec ce projet ? Idéalement quantifiable.
 - Risques en cas de non-réalisation, alternatives possibles.
- 1. Créé/ enlever des équipes
- 2. Calculer les points de chaque équipe
- 3. Afficher le résultat
- 4. Préparer les questions
- 5. Ne pas avoir deux fois le même nom d'équipe
+ 1. Créé/ enlever des équipes.
+ 2. Calculer les points de chaque équipe.
+ 3. Afficher le résultat.
+ 4. Préparer les questions.
+ 5. Ne pas avoir deux fois le même nom d'équipe.
 
 **Plus-value**. Ne plus faire d'erreur de calcule et rendre le tout plus rapide
 
@@ -83,6 +83,10 @@ Créé une application simple permettent au gérant d'ajouter/ enlever des équi
 # 2. Description générale
 
 Objectif de cette section : donner les grandes lignes de la solution à réaliser.
+
+- Garder le format papier pour les équipes.
+- Faire une application pour l'utilisation personnel du gérant.
+- L'application fait automatiquement les calcule et  la mise en forme pour pouvoir afficher les résultats.
 
 ## 2.1. Vue d'ensemble du produit et de son environnement
 
