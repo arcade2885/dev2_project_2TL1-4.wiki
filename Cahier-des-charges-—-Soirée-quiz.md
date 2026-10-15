@@ -15,7 +15,8 @@ type: note
 
 - **Titre :** Cahier des charges — Soirée quiz
 - **Auteurs :** 2TL1-4
-- Historique : dates des différentes versions, et modifications apportées à chaque version. 14/10, modification : titre, auteurs, 1.1, 1.2, 1.3
+- Historique : dates des différentes versions, et modifications apportées à chaque version.
+  14/10, GVH,  modification : titre, auteurs, 1.1, 1.2, 1.3
 - Date de validation par le client
 - ...
 
