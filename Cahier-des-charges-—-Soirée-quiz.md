@@ -18,6 +18,7 @@ type: note
 - Historique : dates des différentes versions, et modifications apportées à chaque version.
   14/10, GVH,  modification : titre, auteurs, 1.1, 1.2, 1.3
   15/10, GVH,  modification : 2.1, 2.2, 2.3, 2.4, 2.5
+  17/10, GVH,  modification : 5 et 6
 - Date de validation par le client
 - ...
 
@@ -318,19 +319,28 @@ Attention : une technologie ne figure ici que si elle est **réellement imposée
 
 Quel est le budget (éventuellement en heures de travail) prévu pour ce projet ?
 
+Il ne veut pas payer des étudients dans le besoin, on fait déjà un project pour nos études, on devrait être content.
+Il n'y pensera que si on fait un programme de la NASA.
+
 # 6. Livrables et planning
 
 ## 6.1. Livrables
 
 Ce qui sera remis au client : application, code source, documentation utilisateur, package installable, ...
 
+l'application directement, il comprendra rien au code source, la doc n'est pas nécessaire non plus car l'appli devra déjà être assez clair.
+
 ## 6.2. Échéances
 
 Les différentes échéances intermédiaires et finales du projet, sous forme d'un calendrier ou d'un diagramme de type Gantt.
 
+¯\_(ツ)_/¯
+
 ## 6.3. Retours vers le client
 
 Les moments prévus pour les démos et les échanges avec le client afin d'obtenir son feedback.
+
+à chaque fonctionnalité fini, une démo devra être possible.
 
 # 7. Validation du projet
 
