@@ -18,7 +18,7 @@ type: note
 - Historique : dates des différentes versions, et modifications apportées à chaque version.
   14/10, GVH,  modification : titre, auteurs, 1.1, 1.2, 1.3
   15/10, GVH,  modification : 2.1, 2.2, 2.3, 2.4, 2.5
-  17/10, GVH,  modification : 5 et 6
+  17/10, GVH,  modification :4, 5 et 6
 - Date de validation par le client
 - ...
 
@@ -137,7 +137,7 @@ Où placer une règle métier ?
 - **RM-02**: Une question peut valoir 1 ou 2 point.
 - **RM-03**: Le gérant peut rajouter un point pour une réponse créative/drôle.
 - **RM-04**: Des question où l'on peut parier ses points existe (même en négatif), mise de 1 à 5 points et l'on gagne sa mise.
-- **RM-05**: Un Joker existe pour chaque équipe, utilisable 1 fois par soirée pour doublé les points de la question sauf le parie et il faut l'activer avant que la question soit afficher.
+- **RM-05**: Un Joker existe pour chaque équipe.
 
 PS: je sais pas si c'est le bonne endroit pour sa.
 
@@ -314,6 +314,11 @@ Les exigences non fonctionnelles doivent également pouvoir être vérifiées. P
 Indiquez ici les éléments qui sont imposés dans le projet : des contraintes internes ou externes qui limitent ou imposent des choix techniques (ex : choix d'un langage de programmation, intégration à une base de données existante), ou qui auront un impact sur le déroulement du projet (ex : délai, contraintes de confidentialité, ...). Les contraintes peuvent également être réglementaires ou législatives (ex : RGPD, documentation aux normes ISO en vigueur, ...).
 
 Attention : une technologie ne figure ici que si elle est **réellement imposée** par le client ou par l'environnement. Sinon, c'est un choix de conception, qui n'a pas sa place dans le cahier des charges.
+
+- l'appli n'est pas fait pour être utiliser par les groupes de joueur.
+- Les questions sont dans une arborescence Quiz -> Musique, Ciné, etc
+- Pour la difficulté des questions soit c'est mis en fin de question entre parenthèse soit il faut deviner
+- Le joker utilisable qu'une fois par soirée pour doublé les points de la question sauf le parie, et il faut l'activer avant que la question soit afficher
 
 # 5. Budget
 
