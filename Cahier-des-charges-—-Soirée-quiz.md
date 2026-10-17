@@ -195,7 +195,7 @@ Pour chaque donnée, préciser :
 
 | *Opération* | *Acteur* | *Fonctionnalité* |
 | --- | --- | --- |
-| Monter le classement | Gérant, Remplacent | F-10 |
+| Montré le classement | Gérant, Remplacent | F-10 |
 | Afficher une question | Gérant | F-11 |
 | Afficher/masqué la réponse | Gérant | F-12 |
 
