@@ -19,6 +19,7 @@ type: note
   14/10, GVH,  modification : titre, auteurs, 1.1, 1.2, 1.3
   15/10, GVH,  modification : 2.1, 2.2, 2.3, 2.4, 2.5
   17/10, GVH,  modification :4, 5 et 6
+  18/10, GVH,  modification :3.1
 - Date de validation par le client
 - ...
 
@@ -218,6 +219,23 @@ Ce tableau reprend la liste de toutes les fonctionnalités, avec les intervenant
 | ------ | ------------------------- | --------- | --------------- |
 | *F-01* | *Réserver un rendez-vous* | *Patient* | *Indispensable* |
 | *F-02* | *...*                     | *...*     | *...*           |
+
+
+| ID     | Fonctionnalité            | Acteur(s) | Priorité        |
+| ------ | ------------------------- | --------- | --------------- |
+| F-01 | créer les équipes | Gérant | Indispensable |
+| F-04 | calculer les points          | Gérant     | Indispensable|
+| F-06 | Activer le joker pour une équipe          | Gérant    | Indispensable|
+| F-10 | afficher le classement sur le projecteur         | Gérant     | Indispensable|
+| F-11 | Afficher une question         | Gérant    | Indispensable|
+| F-12 | Afficher/masqué la réponse         | Gérant    | Indispensable|
+| F-02 | Supprimer une équipe         | Gérant    | souhaitable          |
+| F-05 | Gérer les paries          | Gérant    | souhaitable           |
+| F-07 | Sélectionner une question          | Gérant    | souhaitable           |
+| F-03 | Modifier le nom d'une équipe          | Gérant    | optionnelle           |
+| F-06 | Activer le joker pour une équipe          | Gérant    | optionnelle           |
+| F-08 | Crée une question          | Gérant    | optionnelle           |
+| F-09 | Classer les questions par difficulté/catégorie       | Gérant    | optionnelle           |
 
 Priorités : **indispensable**, **souhaitable**, **optionnelle** (si le temps le permet).
 
