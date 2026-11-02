@@ -191,5 +191,7 @@ Mieux vaut une question ouverte clairement identifiée qu'une supposition prése
 Les termes métier et les abréviations utilisés dans le document, avec leur définition.
 
 # Annexes
-diagrammes UML
+
+[diagramme_de_classe.drawio](https://github.com/user-attachments/files/34279932/diagramme_de_classe.drawio)
+
 <img width="913" height="784" alt="image" src="https://github.com/user-attachments/assets/627310ff-d734-49f0-b479-759a60c59861" />
