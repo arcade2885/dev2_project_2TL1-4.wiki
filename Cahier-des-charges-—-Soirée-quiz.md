@@ -191,5 +191,5 @@ Mieux vaut une question ouverte clairement identifiée qu'une supposition prése
 Les termes métier et les abréviations utilisés dans le document, avec leur définition.
 
 # Annexes
-
-Maquettes détaillées, exemples de données, schémas, comptes rendus ou transcripts des échanges avec le client, ...
+diagrammes UML
+<img width="913" height="784" alt="image" src="https://github.com/user-attachments/assets/627310ff-d734-49f0-b479-759a60c59861" />
