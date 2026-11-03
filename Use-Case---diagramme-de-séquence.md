@@ -2,3 +2,10 @@ F-01[Diagramme de séquence de Guillaume Van Herp.drawio](https://github.com/use
 
 
 F-01[Use Case de Guillaume Van Herp.drawio](https://github.com/user-attachments/files/34137965/Use.Case.de.Guillaume.Van.Herp.drawio)
+
+
+
+[Diagramme séquence F-06 Noah Vandenede.drawio](https://github.com/user-attachments/files/34302248/Diagramme.sequence.F-06.Noah.Vandenede.drawio)
+
+[Use case F-06 Noah Vandenede.drawio](https://github.com/user-attachments/files/34302252/Use.case.F-06.Noah.Vandenede.drawio)
+
