@@ -9,3 +9,7 @@ F-01[Use Case de Guillaume Van Herp.drawio](https://github.com/user-attachments/
 
 [Use case F-06 Noah Vandenede.drawio](https://github.com/user-attachments/files/34302252/Use.case.F-06.Noah.Vandenede.drawio)
 
+
+F-08 : [diagramme_de_sequence_Baptiste_Grolaux.drawio](https://github.com/user-attachments/files/34311421/diagramme_de_sequence_Baptiste_Grolaux.drawio)
+
+F-08 : [Use_case_Baptiste_grolaux.drawio](https://github.com/user-attachments/files/34311426/Use_case_Baptiste_grolaux.drawio)
