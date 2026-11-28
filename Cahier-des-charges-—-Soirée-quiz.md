@@ -210,7 +210,7 @@ Les points qui ne sont pas encore tranchés et qui doivent être clarifiés avec
 
 Mieux vaut une question ouverte clairement identifiée qu'une supposition présentée comme une exigence.
 
-| *Opération* | *Acteur* | *Fonctionnalité* |
+| Question | À poser à | Impact |
 | --- | --- | --- |
 | Les équipes doivent-elles être sauvegardées entre plusieurs soirées ? | Gérant, Remplacent | D-01 |
 | Une question peut-elle appartenir à plusieurs catégories ? | Gérant | F-08 |
