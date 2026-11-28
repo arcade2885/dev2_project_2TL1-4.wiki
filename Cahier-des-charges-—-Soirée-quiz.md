@@ -128,7 +128,6 @@ Une règle ne doit jamais être décrite à deux endroits.
 | F-05 | Gérer les paries          | Gérant    | souhaitable           |
 | F-07 | Sélectionner une question          | Gérant    | souhaitable           |
 | F-03 | Modifier le nom d'une équipe          | Gérant    | optionnelle           |
-| F-06 | Activer le joker pour une équipe          | Gérant    | optionnelle           |
 | F-08 | Crée une question          | Gérant    | optionnelle           |
 | F-09 | Classer les questions par difficulté/catégorie       | Gérant    | optionnelle           |
 
@@ -137,6 +136,15 @@ Priorités : **indispensable**, **souhaitable**, **optionnelle** (si le temps le
 
 ## 3.2. Exigences non fonctionnelles
 
+| ID     | Exigence            |
+| ------ | ------------------------- |
+| ENF-01 | L'application doit fonctionner sans connexion Internet. |
+| ENF-02 | L'application doit démarrer en moins de 5 secondes.          |
+| ENF-03 | L'interface doit être utilisable par une personne ayant peu de connaissances informatiques.  |
+| ENF-04 | Le texte doit être suffisamment grand pour être lisible rapidement. |
+| ENF-05 | Les actions principales doivent être réalisables en moins de trois clics.  |
+| ENF-06 | Les données doivent être sauvegardées automatiquement. |
+| ENF-07 | Les sauvegardes doivent permettre de reprendre une partie après un crash. |
 
 
 # 4. Contraintes
@@ -145,13 +153,16 @@ Priorités : **indispensable**, **souhaitable**, **optionnelle** (si le temps le
 - Les questions sont dans une arborescence Quiz -> Musique, Ciné, etc
 - Pour la difficulté des questions soit c'est mis en fin de question entre parenthèse soit il faut deviner
 - Le joker utilisable qu'une fois par soirée pour doublé les points de la question sauf le parie, et il faut l'activer avant que la question soit afficher
+-L'application fonctionne sous Windows.
+-Aucun accès Internet n'est nécessaire.
+-Une seule soirée quiz est gérée à la fois.
+-Une seule personne utilise l'application simultanément.
 
 # 5. Budget
 
 Quel est le budget (éventuellement en heures de travail) prévu pour ce projet ?
 
-Il ne veut pas payer des étudients dans le besoin, on fait déjà un project pour nos études, on devrait être content.
-Il n'y pensera que si on fait un programme de la NASA.
+Aucun budget financier n'est prévu. Le projet est réalisé dans le cadre d'un travail académique. Et pour le temps que cela va prendre, nous n'en avons pas une idée claire.
 
 # 6. Livrables et planning
 
@@ -162,7 +173,8 @@ l'application directement, il comprendra rien au code source, la doc n'est pas n
 ## 6.2. Échéances
 
 
-¯\_(ツ)_/¯
+Avant la rentrée de Septembre ou à la fin de l'année académique.(Pour le gérant)
+Pour avant les vacances de Noël.(Pour l'école)
 
 ## 6.3. Retours vers le client
 
@@ -176,9 +188,21 @@ Sur quelles bases le client acceptera-t-il la livraison ?
 - Sur quelle base : (ex : les critères d'acceptation de la section 3, ou une version plus complète définie dans un autre document annexe, ou ...) 
 - Comment les anomalies sont-elles signalées et suivies ? Elles doivent citer l'identifiant de l'exigence concernée (ex : EF-01.3).
 
+Le projet sera validé par le gérant.
+
+Une version intermédiaire (MVP) sera présentée lorsque les fonctionnalités essentielles seront terminées :
+- création d'équipe ;
+- gestion des points ;
+- affichage du classement.
+La version finale sera acceptée lorsque toutes les exigences indispensables auront été réalisées.
+
+Les anomalies seront communiquées par le client et référenceront l'identifiant de la fonctionnalité concernée (par exemple F-04).
+
 # 8. Maintenance *(optionnel)*
 
 Qui corrige les anomalies après la livraison, et pendant combien de temps ? Comment le client demande-t-il des évolutions ? Comment cela est-il facturé? 
+
+Les anomalies signalées dans la semaine suivant la livraison seront corrigées gratuitement. Les demandes d'évolution après cette période feront l'objet d'un nouveau devis. Le client pourra signaler les anomalies par e-mail ou directement auprès de l'équipe de développement.
 
 # 9. Questions ouvertes
 
@@ -186,9 +210,28 @@ Les points qui ne sont pas encore tranchés et qui doivent être clarifiés avec
 
 Mieux vaut une question ouverte clairement identifiée qu'une supposition présentée comme une exigence.
 
+| *Opération* | *Acteur* | *Fonctionnalité* |
+| --- | --- | --- |
+| Les équipes doivent-elles être sauvegardées entre plusieurs soirées ? | Gérant, Remplacent | D-01 |
+| Une question peut-elle appartenir à plusieurs catégories ? | Gérant | F-08 |
+| Peut-on annuler l'utilisation d'un joker ? | Gérant | F-06 |
+
 # 10. Glossaire
 
 Les termes métier et les abréviations utilisés dans le document, avec leur définition.
+
+| Terme  | Définition            |
+| ------ | ------------------------- |
+| Équipe | 	Groupe de joueurs participant au quiz.v |
+| Joker | Bonus utilisable une seule fois permettant de doubler les points d'une question (hors pari).      |
+| Pari | Question permettant de miser des points.  |
+| Score | Nombre total de points d'une équipe. |
+| Classement | 	Liste des équipes classées selon leur score.  |
+| Catégorie | Thème d'une question (Cinéma, Musique, Histoire...). |
+| Difficulté | Niveau de la question (facile, moyen, difficile). |
+| Gérant | Organisateur du quiz et utilisateur principal de l'application.  |
+| Serveuse | Personne pouvant encoder des points ou assister le gérant. |
+| Remplaçant | Personne pouvant utiliser l'application à la place du gérant. |
 
 # Annexes
 
