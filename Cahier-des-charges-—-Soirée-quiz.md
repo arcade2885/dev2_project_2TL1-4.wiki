@@ -1,5 +1,15 @@
 # Cahier des charges
+## Information du document
 
+**Titre :** Cahier des charges — Soirée quiz
+
+**Auteurs :** Groupe 4
+
+**Statut date de validation :**  /
+
+**Historique de modification :** /
+
+**Conventions :** /
 # 1. Contexte
 ## 1.1. Présentation du client
 
