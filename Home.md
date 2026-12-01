@@ -1,5 +1,5 @@
 # Wiki du projet 'Soirée quiz'
-## Information sur le porjet :
+## Information sur le projet :
 
 **Titre du projet :** Soirée quiz
 
