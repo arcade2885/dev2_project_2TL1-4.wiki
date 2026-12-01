@@ -69,9 +69,9 @@ Créé une application simple permettent au gérant d'ajouter/ enlever des équi
 
 ## 2.3. Périmètre
 
-**Inclus :** calcule des points, affichage score, minuteur pour les questions, masquer les réponses jusqu'au bon moment, un backup en cas de crash.
+**Inclus :** Calcule des points, affichage score, minuteur pour les questions, masquer les réponses jusqu'au bon moment, un backup en cas de crash.
 
-**Exclus :** il ne faut pas que le classement s'affiche trop tôt ou qu'une réponse se dévoile trop tôt.
+**Exclus :** Il ne faut pas que le classement s'affiche trop tôt ou qu'une réponse se dévoile trop tôt.
 
 ## 2.4. Règles métier
 
@@ -81,9 +81,6 @@ Créé une application simple permettent au gérant d'ajouter/ enlever des équi
 - **RM-04**: Des question où l'on peut parier ses points existe (même en négatif), mise de 1 à 5 points et l'on gagne sa mise.
 - **RM-05**: Un Joker existe pour chaque équipe.
 
-PS: je sais pas si c'est le bonne endroit pour sa.
-
-Une règle ne doit jamais être décrite à deux endroits.
 
 ## 2.5. Données
 
@@ -128,10 +125,10 @@ Une règle ne doit jamais être décrite à deux endroits.
 
 | ID     | Fonctionnalité            | Acteur(s) | Priorité        |
 | ------ | ------------------------- | --------- | --------------- |
-| F-01 | créer les équipes | Gérant | Indispensable |
-| F-04 | calculer les points          | Gérant     | Indispensable|
+| F-01 | Créer les équipes | Gérant | Indispensable |
+| F-04 | Calculer les points          | Gérant     | Indispensable|
 | F-06 | Activer le joker pour une équipe          | Gérant    | Indispensable|
-| F-10 | afficher le classement sur le projecteur         | Gérant     | Indispensable|
+| F-10 | Afficher le classement sur le projecteur         | Gérant     | Indispensable|
 | F-11 | Afficher une question         | Gérant    | Indispensable|
 | F-12 | Afficher/masqué la réponse         | Gérant    | Indispensable|
 | F-02 | Supprimer une équipe         | Gérant    | souhaitable          |
@@ -141,7 +138,7 @@ Une règle ne doit jamais être décrite à deux endroits.
 | F-08 | Crée une question          | Gérant    | optionnelle           |
 | F-09 | Classer les questions par difficulté/catégorie       | Gérant    | optionnelle           |
 
-Priorités : **indispensable**, **souhaitable**, **optionnelle** (si le temps le permet).
+Priorités : **Indispensable**, **Souhaitable**, **Optionnelle** (si le temps le permet).
 
 
 ## 3.2. Exigences non fonctionnelles
@@ -159,7 +156,7 @@ Priorités : **indispensable**, **souhaitable**, **optionnelle** (si le temps le
 
 # 4. Contraintes
 
-- l'appli n'est pas fait pour être utiliser par les groupes de joueur.
+- L'appli n'est pas fait pour être utiliser par les groupes de joueur.
 - Les questions sont dans une arborescence Quiz -> Musique, Ciné, etc
 - Pour la difficulté des questions soit c'est mis en fin de question entre parenthèse soit il faut deviner
 - Le joker utilisable qu'une fois par soirée pour doublé les points de la question sauf le parie, et il faut l'activer avant que la question soit afficher
@@ -178,7 +175,7 @@ Aucun budget financier n'est prévu. Le projet est réalisé dans le cadre d'un 
 
 ## 6.1. Livrables
 
-l'application directement, il comprendra rien au code source, la doc n'est pas nécessaire non plus car l'appli devra déjà être assez clair.
+l'application directement, il n'est pas adepte du code, la doc n'est pas nécessaire non plus car l'appli devra déjà être assez clair.
 
 ## 6.2. Échéances
 
@@ -188,11 +185,11 @@ Pour avant les vacances de Noël.(Pour l'école)
 
 ## 6.3. Retours vers le client
 
-à chaque fonctionnalité fini, une démo devra être possible.
+À chaque fonctionnalité fini, une démo devra être possible.
 
 # 7. Validation du projet
 
-Sur quelles bases le client acceptera-t-il la livraison ?
+Sur quelles bases le client acceptera t-il la livraison ?
 
 - Qui effectue la validation (recette), et à quel(s) moment(s) (MVP, versions intermédiaires, version finale) ?
 - Sur quelle base : (ex : les critères d'acceptation de la section 3, ou une version plus complète définie dans un autre document annexe, ou ...) 
@@ -201,9 +198,9 @@ Sur quelles bases le client acceptera-t-il la livraison ?
 Le projet sera validé par le gérant.
 
 Une version intermédiaire (MVP) sera présentée lorsque les fonctionnalités essentielles seront terminées :
-- création d'équipe ;
-- gestion des points ;
-- affichage du classement.
+- Création d'équipe ;
+- Gestion des points ;
+- Affichage du classement.
 La version finale sera acceptée lorsque toutes les exigences indispensables auront été réalisées.
 
 Les anomalies seront communiquées par le client et référenceront l'identifiant de la fonctionnalité concernée (par exemple F-04).
@@ -232,8 +229,8 @@ Les termes métier et les abréviations utilisés dans le document, avec leur d�
 
 | Terme  | Définition            |
 | ------ | ------------------------- |
-| Équipe | 	Groupe de joueurs participant au quiz.v |
-| Joker | Bonus utilisable une seule fois permettant de doubler les points d'une question (hors pari).      |
+| Équipe |  Groupe de joueurs participant au quiz |
+| Joker | Bonus utilisable une seule fois permettant de doubler les points d'une question (hors pari).|
 | Pari | Question permettant de miser des points.  |
 | Score | Nombre total de points d'une équipe. |
 | Classement | 	Liste des équipes classées selon leur score.  |
