@@ -2,9 +2,9 @@
 
 ## `load_data_question`
 
-**Signature :** `load_data_question(data_question = DATA_FILE_QUESTION)`
+**Signature :** `test_load_data_question(data_question = DATA_FILE_QUESTION)`
 
-**Pointeur vers le code :** [`src/storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py#L37)
+**Pointeur vers le code :** [`tests/test_load_data_question.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/tests/test_load_data_question.py#L37)
 
 | Entrées | Sorties |
 |---|---|
