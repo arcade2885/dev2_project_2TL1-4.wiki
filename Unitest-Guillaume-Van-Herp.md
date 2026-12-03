@@ -1,107 +1,70 @@
-# Spécifications PRE/POST des tests unitaires
+# Nom Étudiant
 
-## `test_fichier_question_inexistant`
+## `load_data_question`
 
-**Méthode testée :** `load_data_question()`
+**Signature :** `load_data_question(data_question = DATA_FILE_QUESTION)`
 
-**Signature :** `test_fichier_question_inexistant()`
-
-**Pointeur vers le code :** [`src/tests/test_storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/tests/test_storage.py)
+**Pointeur vers le code :** [`src/storage.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py#LXX)
 
 | Entrées | Sorties |
 |---|---|
-| Un chemin vers un fichier JSON inexistant. | Une liste vide `[]`. |
+| `data_question` : chemin vers le fichier JSON contenant les questions. Si aucun chemin n'est fourni, utilise `DATA_FILE_QUESTION`. | Une liste d'objets `question`. Si le fichier est absent ou invalide, une liste vide est retournée. |
 
-**PRE :** Le chemin fourni ne correspond à aucun fichier existant.
+**PRE :**
 
-**POST :** La fonction `load_data_question()` retourne une liste vide sans provoquer d'exception.
+- Le fichier JSON existe éventuellement.
+- Si le fichier existe, il contient une structure JSON valide avec une clé `questions`.
+- Chaque élément de `questions` doit être compatible avec `question.from_dict()`.
+
+**POST :**
+
+- Retourne une liste d'objets `question` correspondant aux données enregistrées.
+- Si des questions sont chargées, le compteur d'identifiants est remis à jour avec un identifiant supérieur au maximum existant.
+- Si le fichier n'existe pas ou contient un JSON invalide, retourne une liste vide.
 
 ---
 
-## `test_charger_une_question`
+## `save_data_question`
 
-**Méthode testée :** `load_data_question()`
+**Signature :** `save_data_question(listQuestions: list, data_question = DATA_FILE_QUESTION)`
 
-**Signature :** `test_charger_une_question()`
-
-**Pointeur vers le code :** [`src/tests/test_storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/tests/test_storage.py)
+**Pointeur vers le code :** [`src/storage.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py#LXX)
 
 | Entrées | Sorties |
 |---|---|
-| Un fichier JSON temporaire contenant une question valide avec les attributs `question`, `reponse`, `points` et `difficulte`. | Une liste contenant un objet `question`. |
+| `listQuestions` : liste contenant des objets `question`.<br>`data_question` : chemin du fichier JSON de sauvegarde. | Aucune valeur de retour (`None`). Le fichier JSON est créé ou remplacé. |
 
-**PRE :** Le fichier JSON existe et respecte le format attendu par `question.from_dict()`.
+**PRE :**
 
-**POST :** La fonction retourne une liste contenant une question dont les informations correspondent aux données enregistrées dans le fichier JSON.
+- `listQuestions` est une liste Python valide.
+- Chaque élément de la liste possède une méthode `to_dict()` permettant sa conversion en dictionnaire JSON.
+
+**POST :**
+
+- Le dossier contenant les données est créé s'il n'existe pas.
+- Le fichier JSON contient une clé `questions` contenant les questions converties en dictionnaires.
+- Les données sauvegardées peuvent être relues avec `load_data_question()`.
 
 ---
 
-## `test_sauvegarder_liste_vide`
+## `load_data_equipe`
 
-**Méthode testée :** `save_data_question()`
+**Signature :** `load_data_equipe(data_equipe = DATA_FILE_EQUIPE)`
 
-**Signature :** `test_sauvegarder_liste_vide()`
-
-**Pointeur vers le code :** [`src/tests/test_storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/tests/test_storage.py)
+**Pointeur vers le code :** [`src/storage.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py#LXX)
 
 | Entrées | Sorties |
 |---|---|
-| Une liste vide de questions et un chemin de fichier temporaire. | Un fichier JSON contenant une clé `questions` associée à une liste vide. |
+| `data_equipe` : chemin vers le fichier JSON contenant les équipes. Si aucun chemin n'est fourni, utilise `DATA_FILE_EQUIPE`. | Une liste d'objets `Equipe`. Si le fichier est absent ou invalide, une liste vide est retournée. |
 
-**PRE :** La liste fournie est une liste Python valide pouvant être sérialisée.
+**PRE :**
 
-**POST :** Le fichier JSON est créé et contient une structure valide avec `"questions": []`.
+- Le fichier peut ne pas exister.
+- Si le fichier existe, il contient un JSON valide avec une clé `equipes`.
+- Chaque élément de cette liste doit être compatible avec `Equipe.from_dict()`.
 
----
+**POST :**
 
-## `test_sauvegarder_question`
-
-**Méthode testée :** `save_data_question()`
-
-**Signature :** `test_sauvegarder_question()`
-
-**Pointeur vers le code :** [`src/tests/test_storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/tests/test_storage.py)
-
-| Entrées | Sorties |
-|---|---|
-| Une liste contenant un objet `question` et un chemin de fichier temporaire. | Un fichier JSON contenant les informations de la question sauvegardée. |
-
-**PRE :** Chaque objet de la liste possède une méthode `to_dict()` permettant sa conversion en dictionnaire JSON.
-
-**POST :** Le fichier créé contient les données de la question et celles-ci correspondent à l'objet sauvegardé.
-
----
-
-## `test_fichier_equipe_inexistant`
-
-**Méthode testée :** `load_data_equipe()`
-
-**Signature :** `test_fichier_equipe_inexistant()`
-
-**Pointeur vers le code :** [`src/tests/test_storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/tests/test_storage.py)
-
-| Entrées | Sorties |
-|---|---|
-| Un chemin vers un fichier JSON d'équipe inexistant. | Une liste vide `[]`. |
-
-**PRE :** Le fichier indiqué n'existe pas.
-
-**POST :** La fonction `load_data_equipe()` retourne une liste vide sans erreur.
-
----
-
-## `test_charger_une_equipe`
-
-**Méthode testée :** `load_data_equipe()`
-
-**Signature :** `test_charger_une_equipe()`
-
-**Pointeur vers le code :** [`src/tests/test_storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/tests/test_storage.py)
-
-| Entrées | Sorties |
-|---|---|
-| Un fichier JSON temporaire contenant une équipe valide. | Une liste contenant un objet `Equipe`. |
-
-**PRE :** Le fichier JSON contient une clé `equipes` avec une liste de dictionnaires compatibles avec `Equipe.from_dict()`.
-
-**POST :** La fonction retourne une liste contenant une équipe dont le nom et le score correspondent aux valeurs enregistrées.
+- Retourne une liste d'objets `Equipe correspondant aux données enregistrées.
+- Si des équipes existent, le compteur d'identifiants est réinitialisé après le chargement.
+- Si le fichier est absent, illisible ou invalide, retourne une liste vide.
