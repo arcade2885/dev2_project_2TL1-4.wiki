@@ -4,7 +4,7 @@
 
 **Signature :** `test_load_data_question(data_question = DATA_FILE_QUESTION)`
 
-**Pointeur vers le code :** [`tests/test_load_data_question.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/tests/test_load_data_question.py#L37)
+**Pointeur vers le code :** [`tests/test_load_data_question.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/tests/test_load_data_question.py)
 
 | Entrées | Sorties |
 |---|---|
@@ -26,9 +26,9 @@
 
 ## `save_data_question`
 
-**Signature :** `save_data_question(listQuestions: list, data_question = DATA_FILE_QUESTION)`
+**Signature :** `test_save_data_question(listQuestions: list, data_question = DATA_FILE_QUESTION)`
 
-**Pointeur vers le code :** [`src/storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py)
+**Pointeur vers le code :** [`tests/test_save_data_question.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/tests/test_save_data_question.py)
 
 | Entrées | Sorties |
 |---|---|
@@ -49,9 +49,9 @@
 
 ## `load_data_equipe`
 
-**Signature :** `load_data_equipe(data_equipe = DATA_FILE_EQUIPE)`
+**Signature :** `test_load_data_equipe(data_equipe = DATA_FILE_EQUIPE)`
 
-**Pointeur vers le code :** [`src/storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py)
+**Pointeur vers le code :** [`tests/test_load_data_equipe.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/tests/test_load_data_equipe.py)
 
 | Entrées | Sorties |
 |---|---|
