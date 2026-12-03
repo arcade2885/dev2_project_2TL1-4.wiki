@@ -1,10 +1,10 @@
-# Nom Étudiant
+# Guillaume Van Herp
 
 ## `load_data_question`
 
 **Signature :** `load_data_question(data_question = DATA_FILE_QUESTION)`
 
-**Pointeur vers le code :** [`src/storage.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py#LXX)
+**Pointeur vers le code :** [`src/storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py)
 
 | Entrées | Sorties |
 |---|---|
@@ -12,15 +12,15 @@
 
 **PRE :**
 
-- Le fichier JSON existe éventuellement.
-- Si le fichier existe, il contient une structure JSON valide avec une clé `questions`.
+- Le fichier JSON peut ne pas exister.
+- Si le fichier existe, il doit contenir un JSON valide avec une clé `questions`.
 - Chaque élément de `questions` doit être compatible avec `question.from_dict()`.
 
 **POST :**
 
 - Retourne une liste d'objets `question` correspondant aux données enregistrées.
-- Si des questions sont chargées, le compteur d'identifiants est remis à jour avec un identifiant supérieur au maximum existant.
-- Si le fichier n'existe pas ou contient un JSON invalide, retourne une liste vide.
+- Si des questions sont chargées, le compteur d'identifiants est remis à jour avec une valeur supérieure à l'identifiant maximal.
+- Si le fichier est absent ou invalide, retourne une liste vide.
 
 ---
 
@@ -28,20 +28,20 @@
 
 **Signature :** `save_data_question(listQuestions: list, data_question = DATA_FILE_QUESTION)`
 
-**Pointeur vers le code :** [`src/storage.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py#LXX)
+**Pointeur vers le code :** [`src/storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py)
 
 | Entrées | Sorties |
 |---|---|
-| `listQuestions` : liste contenant des objets `question`.<br>`data_question` : chemin du fichier JSON de sauvegarde. | Aucune valeur de retour (`None`). Le fichier JSON est créé ou remplacé. |
+| `listQuestions` : liste d'objets `question` à sauvegarder.<br>`data_question` : chemin du fichier JSON de destination. | Aucune valeur de retour (`None`). Le fichier JSON est créé ou remplacé. |
 
 **PRE :**
 
 - `listQuestions` est une liste Python valide.
-- Chaque élément de la liste possède une méthode `to_dict()` permettant sa conversion en dictionnaire JSON.
+- Chaque objet de la liste possède une méthode `to_dict()` permettant sa conversion en dictionnaire JSON.
 
 **POST :**
 
-- Le dossier contenant les données est créé s'il n'existe pas.
+- Le dossier `data` est créé s'il n'existe pas.
 - Le fichier JSON contient une clé `questions` contenant les questions converties en dictionnaires.
 - Les données sauvegardées peuvent être relues avec `load_data_question()`.
 
@@ -51,7 +51,7 @@
 
 **Signature :** `load_data_equipe(data_equipe = DATA_FILE_EQUIPE)`
 
-**Pointeur vers le code :** [`src/storage.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py#LXX)
+**Pointeur vers le code :** [`src/storage.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/storage.py)
 
 | Entrées | Sorties |
 |---|---|
@@ -59,12 +59,12 @@
 
 **PRE :**
 
-- Le fichier peut ne pas exister.
-- Si le fichier existe, il contient un JSON valide avec une clé `equipes`.
-- Chaque élément de cette liste doit être compatible avec `Equipe.from_dict()`.
+- Le fichier peut ne pas encore exister.
+- Si le fichier existe, il doit contenir un JSON valide avec une clé `equipes`.
+- Chaque élément de la liste doit être compatible avec `Equipe.from_dict()`.
 
 **POST :**
 
-- Retourne une liste d'objets `Equipe correspondant aux données enregistrées.
-- Si des équipes existent, le compteur d'identifiants est réinitialisé après le chargement.
-- Si le fichier est absent, illisible ou invalide, retourne une liste vide.
+- Retourne une liste d'objets `Equipe` correspondant aux équipes enregistrées.
+- Si la liste n'est pas vide, le compteur d'identifiants de `Equipe` est réinitialisé après le chargement.
+- Si le fichier est absent, illisible ou contient un JSON invalide, retourne une liste vide.
