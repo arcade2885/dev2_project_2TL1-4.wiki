@@ -2,7 +2,7 @@
 
 ## `load_data_question`
 
-**Signature :** `test_load_data_question(data_question = DATA_FILE_QUESTION)`
+**Signature :** `load_data_question(data_question = DATA_FILE_QUESTION)`
 
 **Pointeur vers le code :** [`tests/test_load_data_question.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/tests/test_load_data_question.py)
 
@@ -26,7 +26,7 @@
 
 ## `save_data_question`
 
-**Signature :** `test_save_data_question(listQuestions: list, data_question = DATA_FILE_QUESTION)`
+**Signature :** `save_data_question(listQuestions: list, data_question = DATA_FILE_QUESTION)`
 
 **Pointeur vers le code :** [`tests/test_save_data_question.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/tests/test_save_data_question.py)
 
@@ -49,7 +49,7 @@
 
 ## `load_data_equipe`
 
-**Signature :** `test_load_data_equipe(data_equipe = DATA_FILE_EQUIPE)`
+**Signature :** `load_data_equipe(data_equipe = DATA_FILE_EQUIPE)`
 
 **Pointeur vers le code :** [`tests/test_load_data_equipe.py`](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/tests/test_load_data_equipe.py)
 
