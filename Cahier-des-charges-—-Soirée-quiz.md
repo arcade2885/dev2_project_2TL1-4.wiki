@@ -217,11 +217,10 @@ Les points qui ne sont pas encore tranchés et qui doivent être clarifiés avec
 
 Mieux vaut une question ouverte clairement identifiée qu'une supposition présentée comme une exigence.
 
-| Question | À poser à | Impact |
-| --- | --- | --- |
-| Les équipes doivent-elles être sauvegardées entre plusieurs soirées ? | Gérant, Remplacent | D-01 |
-| Une question peut-elle appartenir à plusieurs catégories ? | Gérant | F-08 |
-| Peut-on annuler l'utilisation d'un joker ? | Gérant | F-06 |
+| Question | À poser à | Impact | Réponse |
+| --- | --- | --- | --- |
+| Une question peut-elle appartenir à plusieurs catégories ? | Gérant | F-08 | Que une seul catégorie par question |
+| Peut-on annuler l'utilisation d'un joker ? | Gérant | F-06 | Souhaitable(avant le commencement d'une manche)|
 
 # 10. Glossaire
 
