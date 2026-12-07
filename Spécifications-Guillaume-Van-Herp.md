@@ -44,4 +44,4 @@
 
 **PRE :** `choix1` correspond à une question existante dans `listeQuestion`. La liste contient autant de réponses que de questions.
 
-**POST :** Si l'utilisateur répond **"oui"**, la réponse associée à la question est affichée. Si l'utilisateur répond **"Quitter"**, la fonction se termine. Dans les autres cas, un message d'erreur est affiché et la question est reposée.
+**POST :** Si l'utilisateur répond **"oui"**, la réponse associée à la question est affichée. Si l'utilisateur répond **"quitter"**, la fonction se termine. Dans les autres cas, un message d'erreur est affiché et la question est reposée.
