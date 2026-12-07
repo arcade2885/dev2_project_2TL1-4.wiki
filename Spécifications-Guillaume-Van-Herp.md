@@ -4,7 +4,7 @@
 
 **Signature :** `ajouter_question()`
 
-**Pointeur vers le code :** [`src/main.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/main.py#LXX)
+**Pointeur vers le code :** [`src/main.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/main.py#L127)
 
 | **Entrées** | **Sorties** |
 | ------------ | ----------- |
@@ -20,7 +20,7 @@
 
 **Signature :** `afficherQuestion(listeQuestion)`
 
-**Pointeur vers le code :** [`src/main.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/main.py#LXX)
+**Pointeur vers le code :** [`src/main.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/main.py#L175)
 
 | **Entrées** | **Sorties** |
 | ------------ | ----------- |
@@ -36,7 +36,7 @@
 
 **Signature :** `afficherReponse(choix1, listeQuestion)`
 
-**Pointeur vers le code :** [`src/main.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/main.py#LXX)
+**Pointeur vers le code :** [`src/main.py`, ligne XX](https://github.com/arcade2885/dev2_project_2TL1-4/blob/main/src/main.py#L193)
 
 | **Entrées** | **Sorties** |
 | ------------ | ----------- |
